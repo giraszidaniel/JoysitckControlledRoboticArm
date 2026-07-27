@@ -20,7 +20,7 @@
 
 /*
    Léptetőmotor kivezetések.
-   Ezek a feltöltött kódod szerinti pinek.
+   
 */
 #define IN1_PIN     GPIO_PIN_5
 #define IN1_PORT    GPIOA
